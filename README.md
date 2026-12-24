@@ -167,4 +167,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0695-max-area-of-island](https://github.com/gsribalan/Leetcode-Problems/tree/master/0695-max-area-of-island) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/gsribalan/Leetcode-Problems/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/gsribalan/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
