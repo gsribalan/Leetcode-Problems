@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/gsribalan/Leetcode-Problems/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/gsribalan/Leetcode-Problems/tree/master/0735-asteroid-collision) |
 | [0994-rotting-oranges](https://github.com/gsribalan/Leetcode-Problems/tree/master/0994-rotting-oranges) |
+| [3842-toggle-light-bulbs](https://github.com/gsribalan/Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/gsribalan/Leetcode-Problems/tree/master/0015-3sum) |
+| [3842-toggle-light-bulbs](https://github.com/gsribalan/Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0138-copy-list-with-random-pointer](https://github.com/gsribalan/Leetcode-Problems/tree/master/0138-copy-list-with-random-pointer) |
 | [1172-dinner-plate-stacks](https://github.com/gsribalan/Leetcode-Problems/tree/master/1172-dinner-plate-stacks) |
+| [3842-toggle-light-bulbs](https://github.com/gsribalan/Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Design
 |  |
 | ------- |
@@ -121,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/gsribalan/Leetcode-Problems/tree/master/0735-asteroid-collision) |
+| [3842-toggle-light-bulbs](https://github.com/gsribalan/Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Tree
 |  |
 | ------- |
